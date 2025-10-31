@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Xem tat ca</name>
+   <tag></tag>
+   <elementGuidId>0b9f49db-d082-4639-bfb6-5ea13db31bc7</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//a[@onclick='viewAllTags()']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>a.view-all</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>d6178db8-6c62-4394-98a6-f0610730b88d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>view-all</value>
+      <webElementGuid>8d217753-e8aa-4de2-9de4-d3e19ef28cc2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>javascript:void(0)</value>
+      <webElementGuid>1ae6e50d-47f0-4af3-943d-c8b3d6ef7477</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>onclick</name>
+      <type>Main</type>
+      <value>viewAllTags()</value>
+      <webElementGuid>f19c023c-7ae6-43c9-bd0a-1c4cbb01ee64</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Xem tất cả</value>
+      <webElementGuid>e4247a61-b01a-47d9-8fa7-9e3e3445c73f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;header&quot;)/div[@class=&quot;container&quot;]/div[@class=&quot;main-header d-flex align-items-center&quot;]/ul[@class=&quot;nav navbar-nav flex-row flex-wrap main-menu d-none d-xl-flex&quot;]/li[@class=&quot;has-sub menu-tag&quot;]/div[@class=&quot;dropdown-menu&quot;]/span[9]/a[@class=&quot;view-all&quot;]</value>
+      <webElementGuid>3a46305e-8488-41c6-aa3c-b5aed243a0a7</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//a[@onclick='viewAllTags()']</value>
+      <webElementGuid>853fc5b4-4df1-40db-9677-21cd8bd3652c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//header[@id='header']/div/div/ul/li[4]/div/span[9]/a</value>
+      <webElementGuid>8555e8f4-69a8-4ba8-957e-257acbbf7a0a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:link</name>
+      <type>Main</type>
+      <value>//a[contains(text(),'Xem tất cả')]</value>
+      <webElementGuid>129b613a-01e5-47c0-922c-10f584600e80</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Adventure (2962)'])[1]/following::a[1]</value>
+      <webElementGuid>0edfab74-4a84-4e3c-8646-96ee01e338df</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Shounen (3166)'])[1]/following::a[2]</value>
+      <webElementGuid>0244a980-e931-42c0-a444-3a7fac24e078</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Ngôn Tình (2745)'])[1]/preceding::a[1]</value>
+      <webElementGuid>01127375-db6d-4af3-80bf-a3b88e491ad7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='School Life (2309)'])[1]/preceding::a[2]</value>
+      <webElementGuid>030d546d-13e7-41bb-8e8e-348ca5181ccb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Xem tất cả']/parent::*</value>
+      <webElementGuid>b71c7c53-0fdd-48fa-b32c-77233a386f05</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>(//a[contains(@href, 'javascript:void(0)')])[2]</value>
+      <webElementGuid>6c168410-9373-4a23-972c-f205738c0137</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//span[9]/a</value>
+      <webElementGuid>5feeabf8-3770-4eca-b32e-852c843eb5ad</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'javascript:void(0)' and (text() = 'Xem tất cả' or . = 'Xem tất cả')]</value>
+      <webElementGuid>f9a6d02a-2400-4fae-afc2-1c52dea84344</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_doc ngay</name>
+   <tag></tag>
+   <elementGuidId>7103c09e-ebed-4b53-88f1-2a6242823168</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='manga-detail']/div/div/div/div/div[2]/div[6]/a[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>9498b1f8-654d-46ed-94b2-32e21adb7871</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/truyen-tranh/ta-khong-muon-trung-sinh-dau/chapter-1</value>
+      <webElementGuid>3a0d4021-f76c-40fa-a4e7-ac9c199a7568</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn btn-read</value>
+      <webElementGuid>6bd34467-d407-4697-b0c3-ac7ac1e06572</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Đọc ngay</value>
+      <webElementGuid>f5bb64d5-d427-471f-aea4-b313e6d573b2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;manga-detail&quot;)/div[@class=&quot;main-info&quot;]/div[@class=&quot;row&quot;]/div[@class=&quot;col-12 col-lg-7 col-xxl-8&quot;]/div[@class=&quot;left-info d-block d-lg-flex&quot;]/div[@class=&quot;col-main-info flex-grow-1&quot;]/div[@class=&quot;read-action&quot;]/a[@class=&quot;btn btn-read&quot;]</value>
+      <webElementGuid>75409cea-5aa6-4689-bc9c-0dd325c3fbaf</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='manga-detail']/div/div/div/div/div[2]/div[6]/a[2]</value>
+      <webElementGuid>e02ebd8e-7e54-46dd-87ed-333adb6967e1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:link</name>
+      <type>Main</type>
+      <value>//a[contains(text(),'Đọc ngay')]</value>
+      <webElementGuid>30ae64f2-dfc4-44e1-9410-604a34686cb9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Đọc tiếp'])[1]/following::a[1]</value>
+      <webElementGuid>a6083af8-dc18-4f46-9f36-bfabcfdb4102</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tóm tắt nội dung truyện Ta Không Muốn Trùng Sinh Đâu tại HangTruyen'])[1]/following::a[3]</value>
+      <webElementGuid>cf18c0ea-ba00-41f5-b6d9-c3004e2aac00</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Đọc ngay']/parent::*</value>
+      <webElementGuid>8bfbe2be-5e64-4945-a0aa-acbb0c27ad84</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>(//a[contains(@href, '/truyen-tranh/ta-khong-muon-trung-sinh-dau/chapter-1')])[2]</value>
+      <webElementGuid>f84a2502-6e6c-4a02-8562-dafaeb14a33f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[6]/a[2]</value>
+      <webElementGuid>bd1d8be5-6ffe-4ae5-af1d-45214d3a2b9f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/truyen-tranh/ta-khong-muon-trung-sinh-dau/chapter-1' and (text() = 'Đọc ngay' or . = 'Đọc ngay')]</value>
+      <webElementGuid>57ad2610-7220-43b0-944b-a0a7194c17c1</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

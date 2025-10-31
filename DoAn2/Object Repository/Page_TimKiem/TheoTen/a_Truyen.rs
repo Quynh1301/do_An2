@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Truyen</name>
+   <tag></tag>
+   <elementGuidId>5dcfcbea-270a-427a-b646-f79860fcf211</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>h1.title.title-detail > a</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='manga-detail']/div/div/div/div/div[2]/h1/a</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;Moon Knight (2014)&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>3e2b1db4-7c22-4b0a-b65f-b0f854b72d33</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/truyen-tranh/moon-knight</value>
+      <webElementGuid>17e90555-7dac-4e19-a1dc-c6cb75e7a97d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Moon Knight (2014)</value>
+      <webElementGuid>f9f193cc-9b57-408c-957e-d732d9f5cbd6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;manga-detail&quot;)/div[@class=&quot;main-info&quot;]/div[@class=&quot;row&quot;]/div[@class=&quot;col-12 col-lg-7 col-xxl-8&quot;]/div[@class=&quot;left-info d-block d-lg-flex&quot;]/div[@class=&quot;col-main-info flex-grow-1&quot;]/h1[@class=&quot;title title-detail&quot;]/a[1]</value>
+      <webElementGuid>7b9f5278-81ac-4306-8ae2-1e2d826808e0</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='manga-detail']/div/div/div/div/div[2]/h1/a</value>
+      <webElementGuid>5f155168-b0e9-4ace-97bd-68f2a1781d72</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:link</name>
+      <type>Main</type>
+      <value>//a[contains(text(),'Moon Knight (2014)')]</value>
+      <webElementGuid>663ba7d1-307d-40a3-811c-8b2a195cb775</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Moon Knight (2014)'])[1]/following::a[2]</value>
+      <webElementGuid>3130c164-7bb1-4dc7-b496-f16f1007410d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Thể loại:'])[1]/preceding::a[1]</value>
+      <webElementGuid>92dd530a-745d-41bc-ad13-b4ac5bf9f781</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>//a[contains(@href, '/truyen-tranh/moon-knight')]</value>
+      <webElementGuid>c01f6560-53d6-44e4-8463-3121454062f7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//h1/a</value>
+      <webElementGuid>3de0593f-ed55-4ab4-834a-85cdf44a6a2e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/truyen-tranh/moon-knight' and (text() = 'Moon Knight (2014)' or . = 'Moon Knight (2014)')]</value>
+      <webElementGuid>991500fc-b4ef-4824-b237-36755f9d9ca3</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

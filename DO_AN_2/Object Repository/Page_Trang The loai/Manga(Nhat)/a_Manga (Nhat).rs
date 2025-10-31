@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Manga (Nhat)</name>
+   <tag></tag>
+   <elementGuidId>164b51f5-a984-499d-845f-810ac2931b16</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>a.dropdown-item</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//header[@id='header']/div/div/ul/li[3]/div/span/a</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>00020747-dca4-43ed-9ac8-2f1996222a26</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>dropdown-item</value>
+      <webElementGuid>a4f0c753-c7a3-4ae6-b0ca-e061e51f7ae9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/the-loai/manga</value>
+      <webElementGuid>51da957c-f220-4274-acc8-3a8deba3fb37</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Manga (Nhật)</value>
+      <webElementGuid>cfd6cfb6-44df-40e0-9426-35629be0f857</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;header&quot;)/div[@class=&quot;container&quot;]/div[@class=&quot;main-header d-flex align-items-center&quot;]/ul[@class=&quot;nav navbar-nav flex-row flex-wrap main-menu d-none d-xl-flex&quot;]/li[@class=&quot;has-sub&quot;]/div[@class=&quot;dropdown-menu&quot;]/span[1]/a[@class=&quot;dropdown-item&quot;]</value>
+      <webElementGuid>d2efc376-3905-4183-a092-158fa13f95c4</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//header[@id='header']/div/div/ul/li[3]/div/span/a</value>
+      <webElementGuid>48d6a004-4d0f-488b-9120-202d3f2c13f2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:link</name>
+      <type>Main</type>
+      <value>//a[contains(text(),'Manga (Nhật)')]</value>
+      <webElementGuid>2cda8303-46cc-413d-803f-99b5d8905748</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Thể loại'])[1]/following::a[1]</value>
+      <webElementGuid>7d38c50d-863f-48d5-ab27-210ac2271e03</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Hot nhất'])[1]/following::a[2]</value>
+      <webElementGuid>7a9399aa-ec4d-4a5b-a006-15a024ff333f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Manhua (Trung)'])[1]/preceding::a[1]</value>
+      <webElementGuid>200d6f3d-51b2-4c76-8762-f1f40802504e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Manhwa (Hàn)'])[1]/preceding::a[2]</value>
+      <webElementGuid>0187d60a-230a-4ed5-8c22-8c37609a57ea</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Manga (Nhật)']/parent::*</value>
+      <webElementGuid>bf409c31-2843-4f48-a46f-849454b58626</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>//a[contains(@href, '/the-loai/manga')]</value>
+      <webElementGuid>fac8cf97-c54e-49d5-ad37-13f4862ff2ab</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//span/a</value>
+      <webElementGuid>4031d3d6-4665-4029-bf13-811d388a64a6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/the-loai/manga' and (text() = 'Manga (Nhật)' or . = 'Manga (Nhật)')]</value>
+      <webElementGuid>2c51db09-706b-40b2-bd56-978df8993f86</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

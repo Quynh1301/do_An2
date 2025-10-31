@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Tim kiem theo ngay thang</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>05eb47af-0c4e-4bf0-8903-e685a3a540f5</testCaseGuid>
+</TestCaseEntity>

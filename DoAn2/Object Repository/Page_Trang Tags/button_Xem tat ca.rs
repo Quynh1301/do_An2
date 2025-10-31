@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Xem tat ca</name>
+   <tag></tag>
+   <elementGuidId>3d6e3e8e-8d9e-4091-99a2-f2bd996b3112</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@onclick='viewAllTags()']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>button.view-all</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>1c635f55-578f-4123-b0bb-c93eb6dad04c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>view-all</value>
+      <webElementGuid>fa7652ac-2d95-49b2-8585-f2c86641942b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>onclick</name>
+      <type>Main</type>
+      <value>viewAllTags()</value>
+      <webElementGuid>a2c79783-63ed-4830-a8fa-c9ce984fe148</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Xem tất cả</value>
+      <webElementGuid>7b7fddfa-84dd-4958-99b4-47d32482644d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;header&quot;)/div[@class=&quot;container&quot;]/div[@class=&quot;main-header d-flex align-items-center&quot;]/ul[@class=&quot;nav navbar-nav flex-row flex-wrap main-menu d-none d-xl-flex&quot;]/li[@class=&quot;has-sub menu-tag&quot;]/div[@class=&quot;dropdown-menu&quot;]/span[10]/button[@class=&quot;view-all&quot;]</value>
+      <webElementGuid>c87638e7-eae1-48f5-9611-377fb5394d73</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@onclick='viewAllTags()']</value>
+      <webElementGuid>839f369a-2be5-448f-818a-a0aef1c5ead8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//header[@id='header']/div/div/ul/li[4]/div/span[10]/button</value>
+      <webElementGuid>47834dbd-cb92-4ccb-adb8-6259f2af8f7b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='School Life (2272)'])[1]/following::button[1]</value>
+      <webElementGuid>f0b80284-b768-415a-bbe6-1ad8a8f5d605</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Ngôn Tình (2659)'])[1]/following::button[1]</value>
+      <webElementGuid>52d1e811-5c87-45ec-9965-79a83e9a1dbc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='HangTruyen (215)'])[2]/preceding::button[1]</value>
+      <webElementGuid>84f577b7-1361-417e-8fe6-769ff287a550</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Shoujo (2060)'])[1]/preceding::button[1]</value>
+      <webElementGuid>2d562f8c-7c6a-4f32-8771-5d64558edd1c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Xem tất cả']/parent::*</value>
+      <webElementGuid>a1b6bf5f-fdb1-4511-ab53-d414cac75a4d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//button</value>
+      <webElementGuid>a6344790-db21-4d59-9486-62d3a633a4ee</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[(text() = 'Xem tất cả' or . = 'Xem tất cả')]</value>
+      <webElementGuid>76d3e802-128a-4dab-bf12-fba648ed7771</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

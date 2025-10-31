@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>textarea_Điền Lỗi</name>
+   <tag></tag>
+   <elementGuidId>d1db0b96-0abb-4c1e-af0b-8c88c0339c7d</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(//textarea[@name='content'])[3]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>form.report-form > textarea[name=&quot;content&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>textarea</value>
+      <webElementGuid>5798560b-6df2-4489-9a09-42e53cd40c25</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-control form-control-textarea</value>
+      <webElementGuid>fe23ceb8-94e2-4331-b2e8-11ee33b16808</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>content</value>
+      <webElementGuid>3be8bbc8-3d34-43c9-bb11-abbef84a3943</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>maxlength</name>
+      <type>Main</type>
+      <value>3000</value>
+      <webElementGuid>4ba553c6-7c5f-43a7-863b-335841eb0e58</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Gặp vấn đề khác xin điền ở đây...</value>
+      <webElementGuid>283ce547-e889-43f8-969f-e9d98e2779be</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;ReportModal&quot;)/div[@class=&quot;modal-dialog modal-dialog-centered&quot;]/div[@class=&quot;modal-content&quot;]/div[@class=&quot;modal-body&quot;]/form[@class=&quot;report-form&quot;]/textarea[@class=&quot;form-control form-control-textarea&quot;]</value>
+      <webElementGuid>835588f5-2061-4f85-9578-bd665a7c4190</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//textarea[@name='content'])[3]</value>
+      <webElementGuid>5ffc5577-cab0-4b7e-9ae8-fa9d668755d0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='ReportModal']/div/div/div[2]/form/textarea</value>
+      <webElementGuid>566676dd-1268-48fd-acee-f6606bd26c67</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//form/textarea</value>
+      <webElementGuid>4ba4e130-d770-4bb6-9ce2-4cd638d35fba</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//textarea[@name = 'content' and @placeholder = 'Gặp vấn đề khác xin điền ở đây...']</value>
+      <webElementGuid>7ed15e8b-74c2-40d2-861b-59b88bb54c09</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

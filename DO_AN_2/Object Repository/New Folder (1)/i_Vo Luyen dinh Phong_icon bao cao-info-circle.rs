@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Vo Luyen dinh Phong_icon bao cao-info-circle</name>
+   <tag></tag>
+   <elementGuidId>ce129e6e-7eab-4dfb-9310-b6f871c46f1c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>i.icon-info-circle</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//header[@id='readingHeader']/div[2]/a/i</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>c88da292-ad36-41e2-b9d1-9c720cf6fe31</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>icon-info-circle</value>
+      <webElementGuid>6b5516ca-279b-4ca8-8a49-bd37ca49bcef</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;readingHeader&quot;)/div[@class=&quot;r-right&quot;]/a[@class=&quot;report m-0&quot;]/i[@class=&quot;icon-info-circle&quot;]</value>
+      <webElementGuid>87a43190-b3ae-404f-9119-710fa5a6dcde</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//header[@id='readingHeader']/div[2]/a/i</value>
+      <webElementGuid>be21adc1-e749-4533-a9f6-6b77f64239be</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//a/i</value>
+      <webElementGuid>f29f4909-50ca-45e5-8333-93605ee70fc1</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

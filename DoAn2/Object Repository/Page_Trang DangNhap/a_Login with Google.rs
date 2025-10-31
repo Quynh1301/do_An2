@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Login with Google</name>
+   <tag></tag>
+   <elementGuidId>395536f8-7bcc-48cc-b323-c8b2fb2f2d24</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#google-authen-btn</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//a[@id='google-authen-btn']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>a52fcf20-3bca-4cea-a179-2e04e48d10ec</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>google btn</value>
+      <webElementGuid>db428c0a-67d5-47b2-a2c0-4b85ecf2a451</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>google-authen-btn</value>
+      <webElementGuid>4d0e6eb4-806e-4ebb-89cd-2ad437bb9d5b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                         Login with
+                        Google
+                    </value>
+      <webElementGuid>0a22312f-2789-425e-bbe2-9a0cb134f356</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;google-authen-btn&quot;)</value>
+      <webElementGuid>94d869ed-ee81-4ef1-9da0-0dfcc5ff25e8</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//a[@id='google-authen-btn']</value>
+      <webElementGuid>e937d69a-fcfe-457e-8775-65432949715a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='loginModal']/div/div/div[2]/form/a</value>
+      <webElementGuid>1768880a-dca4-4435-adff-443bebb2b5df</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Đăng nhập'])[2]/following::a[1]</value>
+      <webElementGuid>7dc652ba-6200-44bb-9dc5-a480c0520c3f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Nữ Cường (11)'])[2]/following::a[1]</value>
+      <webElementGuid>b4265fa9-3266-4048-8b60-303fcf267225</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Nhật Bản'])[1]/preceding::a[2]</value>
+      <webElementGuid>c8a76082-180d-4f5f-bec4-c894047cf43d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>(//a[contains(@href, '')])[170]</value>
+      <webElementGuid>07ed3490-11d6-4503-b0e9-0522cb42070d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/form/a</value>
+      <webElementGuid>b7ac5da8-5898-458b-b96d-27fb7f7e0032</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@id = 'google-authen-btn' and (text() = '
+                         Login with
+                        Google
+                    ' or . = '
+                         Login with
+                        Google
+                    ')]</value>
+      <webElementGuid>f5fd3cb7-22d4-42b8-9537-1cf21b93d68b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

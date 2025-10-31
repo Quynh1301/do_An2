@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>NangCao_TheoTen</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7b9827b4-205e-44e5-b8cc-c863dc91bc10</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c7dc9359-ca6e-45ba-a0d4-c61fda988a13</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>c7dc9359-ca6e-45ba-a0d4-c61fda988a13</id>
+      <masked>false</masked>
+      <name>TenTruyen</name>
+   </variable>
+</TestCaseEntity>

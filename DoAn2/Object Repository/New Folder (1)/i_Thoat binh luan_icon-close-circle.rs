@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Thoat binh luan_icon-close-circle</name>
+   <tag></tag>
+   <elementGuidId>a0481a96-60b6-49c9-92e4-c293a4f04900</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div.offcanvas-body > div.list-all-comments > div.offcanvas-header > button.btn-close > i.icon-close-circle</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='offcanvasComment']/div/div/div/button/i</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>2f1ac50f-7c13-4ff5-97b7-e205ec4e5bc7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>icon-close-circle</value>
+      <webElementGuid>a4072e9e-4516-4087-a1d4-80d8a8e183c9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;offcanvasComment&quot;)/div[@class=&quot;offcanvas-body&quot;]/div[@class=&quot;list-all-comments&quot;]/div[@class=&quot;offcanvas-header&quot;]/button[@class=&quot;btn-close&quot;]/i[@class=&quot;icon-close-circle&quot;]</value>
+      <webElementGuid>08e5dea3-73fa-4a0b-995b-e0af800fbf19</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='offcanvasComment']/div/div/div/button/i</value>
+      <webElementGuid>2e52c4b5-a5a8-4039-99cb-3f8f5a4a1be5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//main/div[2]/div/div/div/button/i</value>
+      <webElementGuid>3d4569f3-4254-479d-95f0-9b12706d157b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Chapter tim kiem_form-control</name>
+   <tag></tag>
+   <elementGuidId>1dfef6e8-4033-4435-bcbb-e1be3c088466</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div.topleft-list > form.d-xl-flex.form-search > input.form-control</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>(//input[@type='text'])[2]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>e1c3b793-28d8-4c4f-b783-c9f75e2e750c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-control</value>
+      <webElementGuid>4dab6cef-ce65-48e5-9d80-1884e5caccaf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>4090f305-77ab-4494-857e-36728a1f6d1c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Tìm kiếm</value>
+      <webElementGuid>0fcd1d3e-f8e9-41fb-926f-357ba461c013</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-label</name>
+      <type>Main</type>
+      <value>Tìm kiếm</value>
+      <webElementGuid>22650b43-c020-4967-9900-37c1dbe34258</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;manga-detail&quot;)/div[@class=&quot;row&quot;]/div[@class=&quot;col-12 col-lg-8&quot;]/div[@class=&quot;list-chapters-wrapper&quot;]/div[@class=&quot;top-list&quot;]/div[@class=&quot;topleft-list&quot;]/form[@class=&quot;d-xl-flex form-search&quot;]/input[@class=&quot;form-control&quot;]</value>
+      <webElementGuid>4d65788c-5673-45e8-aa86-5f65f2b7a7d8</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//input[@type='text'])[2]</value>
+      <webElementGuid>7b85647b-3ee4-4306-8f67-9d019aa098b6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='manga-detail']/div[2]/div/div/div/div/form/input</value>
+      <webElementGuid>ab3446f4-051d-43f1-aa1a-0de39172a22a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div/div/div/div/form/input</value>
+      <webElementGuid>0cb965fd-ca4a-4e64-92a1-65b4a1ea0896</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'text' and @placeholder = 'Tìm kiếm']</value>
+      <webElementGuid>6e37b432-f2d6-4bf9-a86e-87bf7bfd8314</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

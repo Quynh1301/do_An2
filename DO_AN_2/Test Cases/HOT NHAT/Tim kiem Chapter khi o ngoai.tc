@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Tim kiem Chapter khi o ngoai</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>da100be8-30c5-4d15-b449-dec837ae29d9</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>e4137575-66d8-4867-b7b5-5b8c2e18859c</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>e4137575-66d8-4867-b7b5-5b8c2e18859c</id>
+      <masked>false</masked>
+      <name>Chap</name>
+   </variable>
+</TestCaseEntity>

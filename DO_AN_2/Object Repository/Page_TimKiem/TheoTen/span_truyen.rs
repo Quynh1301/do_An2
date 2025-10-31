@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_truyen</name>
+   <tag></tag>
+   <elementGuidId>fbbf2f42-34d4-4efd-a001-8593ee043d0e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>span.color</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='search-suggest']/div/ul/li/div[2]/h3/a/span</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Moon Knight (2014)&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>0871b39f-7bad-4b67-bb99-1a54e7d1e42e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>color</value>
+      <webElementGuid>2a757624-98d9-44a5-ac2f-f45b0a4d8a76</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Moon Knight</value>
+      <webElementGuid>b946bb92-be19-4d71-949b-3fc19aa9828e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;search-suggest&quot;)/div[@class=&quot;tab-content&quot;]/ul[@class=&quot;result list-unstyled&quot;]/li[1]/div[@class=&quot;p-content flex-grow-1&quot;]/h3[@class=&quot;m-name&quot;]/a[1]/span[@class=&quot;color&quot;]</value>
+      <webElementGuid>18716a47-fb74-4f45-a7b2-f354b2aea692</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='search-suggest']/div/ul/li/div[2]/h3/a/span</value>
+      <webElementGuid>f411c588-7174-4c15-9d36-a4d98a8468e7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Nâng cao'])[1]/following::span[1]</value>
+      <webElementGuid>fb11970d-1b37-49e8-960e-f55ef0a9e20b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Issue #1 (Marvel Vietnam)'])[1]/preceding::span[1]</value>
+      <webElementGuid>ee4b5c01-4980-4df7-8a37-75f89db1be0d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Moon Knight']/parent::*</value>
+      <webElementGuid>d895490e-7fab-4c20-8819-f32a77eddb0a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//a/span</value>
+      <webElementGuid>0a62d16e-b2bf-4182-8dda-cbc2f84bd254</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Moon Knight' or . = 'Moon Knight')]</value>
+      <webElementGuid>8b213980-9ec9-4b09-87d7-3480437bb93d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

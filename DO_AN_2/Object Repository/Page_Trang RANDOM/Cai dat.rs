@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Cai dat</name>
+   <tag></tag>
+   <elementGuidId>12585fbb-938f-4315-9d6d-479141cca3b6</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//header[@id='readingHeader']/div[2]/a[3]/i</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>i.icon-setting-2</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>bf306f11-7684-452d-8e0e-4c4ff04b84b0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>icon-setting-2</value>
+      <webElementGuid>4fdf5b3e-0540-490f-a35d-d9d953ce7297</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;readingHeader&quot;)/div[@class=&quot;r-right&quot;]/a[@class=&quot;show-setting d-flex&quot;]/i[@class=&quot;icon-setting-2&quot;]</value>
+      <webElementGuid>3cd3b63e-2261-421f-a300-56346f578ed7</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//header[@id='readingHeader']/div[2]/a[3]/i</value>
+      <webElementGuid>49c326be-f256-4759-8a7d-22a8703ccdb6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//a[3]/i</value>
+      <webElementGuid>59186193-54ed-4aac-ad8e-064b7d505243</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

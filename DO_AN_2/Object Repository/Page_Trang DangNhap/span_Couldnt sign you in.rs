@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Couldnt sign you in</name>
+   <tag></tag>
+   <elementGuidId>999f9808-78c6-47f5-bb02-c9c1917d19ed</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//h1[@id='headingText']/span</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#headingText > span</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>3608c9b2-6260-4f86-a443-242ea89fa328</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Couldn’t sign you in</value>
+      <webElementGuid>05b8e4ce-ba53-4b8b-b2a4-256d352060cd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;headingText&quot;)/span[1]</value>
+      <webElementGuid>1f1ccfa1-d0c7-4ae2-9a63-084e15960322</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//h1[@id='headingText']/span</value>
+      <webElementGuid>8aab0efd-12cf-4dc9-adaf-8578f655bde5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Learn more'])[1]/preceding::span[1]</value>
+      <webElementGuid>4815db7a-6d5d-4232-ad82-9aba73a60671</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Couldn’t sign you in']/parent::*</value>
+      <webElementGuid>9d89f8a1-afca-4fd9-a64b-b6069eb5a4e8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//h1/span</value>
+      <webElementGuid>278bd5a8-b0a6-4b4e-8734-d03dc17ab91f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Couldn’t sign you in' or . = 'Couldn’t sign you in')]</value>
+      <webElementGuid>f88d9095-c00b-40b9-98b6-336c1f9b25fe</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

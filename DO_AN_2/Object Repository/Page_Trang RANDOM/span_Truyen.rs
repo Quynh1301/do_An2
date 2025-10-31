@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Truyen</name>
+   <tag></tag>
+   <elementGuidId>40e086bd-46e2-4fcf-b0e9-7fc2abd8f04d</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='main-content']/div/div/span[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>span.item.breadcrumb_last</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>1749bb5f-75e7-420b-abbb-4db81cda57f3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>item breadcrumb_last</value>
+      <webElementGuid>9a7a325e-74eb-4a2a-b583-e3882c74d891</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-current</name>
+      <type>Main</type>
+      <value>page</value>
+      <webElementGuid>65f9e994-f80b-4a3e-9b95-f5a46b07cf17</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Quỷ Troll Mạnh Nhất Thế Giới</value>
+      <webElementGuid>f548527f-04ba-443a-9841-504fb2bd9bbb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;main-content&quot;)/div[@class=&quot;container&quot;]/div[@class=&quot;page-breadcrumb&quot;]/span[@class=&quot;item breadcrumb_last&quot;]</value>
+      <webElementGuid>3f774a15-4e9c-4437-9cc8-9416618f2c0b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='main-content']/div/div/span[2]</value>
+      <webElementGuid>57ebdc18-2695-47b4-8f6d-cf0bdf7d1c18</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Trang chủ'])[2]/following::span[1]</value>
+      <webElementGuid>e3ddba4c-4c1b-4b75-aae5-cb18ee6b6a08</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Quỷ Troll Mạnh Nhất Thế Giới'])[2]/preceding::span[1]</value>
+      <webElementGuid>3e19746e-d244-4029-ba57-d5e37c701008</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Quỷ Troll Mạnh Nhất Thế Giới']/parent::*</value>
+      <webElementGuid>34a16ef4-b554-4339-a679-c80cda216fb3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//main/div/div/div/span[2]</value>
+      <webElementGuid>0f82a76c-a25d-4777-88d3-04986d9a815c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Quỷ Troll Mạnh Nhất Thế Giới' or . = 'Quỷ Troll Mạnh Nhất Thế Giới')]</value>
+      <webElementGuid>2756bc3b-798b-4e72-9d3a-ff0b586467c9</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

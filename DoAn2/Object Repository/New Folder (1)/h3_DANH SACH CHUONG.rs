@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>h3_DANH SACH CHUONG</name>
+   <tag></tag>
+   <elementGuidId>25d223a5-6939-48b8-8a7d-5d990b484e55</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>h3.m-title</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='manga-detail']/div[2]/div/div/h3</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>h3</value>
+      <webElementGuid>d30b5061-0cf7-404d-9985-d9f5108001a7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>m-title</value>
+      <webElementGuid>8a86efe5-b5ed-432b-900c-c28192c5d202</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>DANH SÁCH CHƯƠNG</value>
+      <webElementGuid>323b6b03-f19f-41fa-af07-5271cfc76bef</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;manga-detail&quot;)/div[@class=&quot;row&quot;]/div[@class=&quot;col-12 col-lg-8&quot;]/div[@class=&quot;list-chapters-wrapper&quot;]/h3[@class=&quot;m-title&quot;]</value>
+      <webElementGuid>6ffc0100-459d-41a1-b3e1-89f7c2994f3f</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='manga-detail']/div[2]/div/div/h3</value>
+      <webElementGuid>34245366-23fc-46a1-b9e5-4d68dc77d57a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Chap'])[1]/preceding::h3[1]</value>
+      <webElementGuid>d9303364-2410-414c-96ca-f551fdcc9ee9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Ngày cập nhật'])[1]/preceding::h3[1]</value>
+      <webElementGuid>0acea943-71f1-4b83-b113-9af0c3f62964</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='DANH SÁCH CHƯƠNG']/parent::*</value>
+      <webElementGuid>aa0db89c-3e8c-422a-a28a-0f60244f36cc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//h3</value>
+      <webElementGuid>403a6134-4af0-468c-99b3-45182b1c7815</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//h3[(text() = 'DANH SÁCH CHƯƠNG' or . = 'DANH SÁCH CHƯƠNG')]</value>
+      <webElementGuid>23adcc6d-0a9c-4ff1-9182-c81d030994be</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

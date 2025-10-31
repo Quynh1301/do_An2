@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>p_Cam on ban bao cao. Chung toi se fix trong thoi gian som nhat</name>
+   <tag></tag>
+   <elementGuidId>c2b90ba1-6812-40d3-ad33-430166030e8f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>p</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='vote_noti']/p</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>p</value>
+      <webElementGuid>e3773b7f-51f2-4b2d-a07d-2805a08737c6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Cảm ơn bạn đã báo cáo. Chúng tôi sẽ fix trong thời gian sớm nhất</value>
+      <webElementGuid>de159a99-f96f-49fa-81d2-f87d05641bdc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;vote_noti&quot;)/p[1]</value>
+      <webElementGuid>5aaf65dd-61ef-42d4-8c3c-bb6fb2ff04e1</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='vote_noti']/p</value>
+      <webElementGuid>b4cf941f-26ba-4993-904e-4587b761736e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Đăng nhập'])[1]/following::p[1]</value>
+      <webElementGuid>274f0d6e-6845-481d-ae58-3ab597afb1a4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Võ Luyện Đỉnh Phong'])[1]/preceding::p[1]</value>
+      <webElementGuid>8bb7e9d9-6107-41bd-a1e6-f1d676dc82e7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Cảm ơn bạn đã báo cáo. Chúng tôi sẽ fix trong thời gian sớm nhất']/parent::*</value>
+      <webElementGuid>a311bc0c-807f-4fb9-9dca-5b5c9a9cef40</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//p</value>
+      <webElementGuid>a7a67662-9ba2-4ccf-bbee-34a1f85cb8f2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//p[(text() = 'Cảm ơn bạn đã báo cáo. Chúng tôi sẽ fix trong thời gian sớm nhất' or . = 'Cảm ơn bạn đã báo cáo. Chúng tôi sẽ fix trong thời gian sớm nhất')]</value>
+      <webElementGuid>5a6ca62c-87f7-4f50-9ac5-3e7c685469be</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

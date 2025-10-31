@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Thoat cai dat_icon-close-circle</name>
+   <tag></tag>
+   <elementGuidId>cd8d5301-98ba-4dd3-9a0c-8a0d7a625e03</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div.offcanvas-body > div.offcanvas-header > button.btn-close > i.icon-close-circle</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='offcanvasSetting']/div/div/button/i</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>44a1b102-1f8b-4fd1-b2ea-f53060feffa9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>icon-close-circle</value>
+      <webElementGuid>215884de-e769-4a17-b2be-07b835df25f6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;offcanvasSetting&quot;)/div[@class=&quot;offcanvas-body&quot;]/div[@class=&quot;offcanvas-header&quot;]/button[@class=&quot;btn-close&quot;]/i[@class=&quot;icon-close-circle&quot;]</value>
+      <webElementGuid>87f8e5d9-d6ca-43e9-87be-b4d3acbd820c</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='offcanvasSetting']/div/div/button/i</value>
+      <webElementGuid>eab2c10c-9395-4ab4-bba0-9c9bff7e773d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div/button/i</value>
+      <webElementGuid>bbc43bee-d409-497b-89fa-430669bf2e11</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

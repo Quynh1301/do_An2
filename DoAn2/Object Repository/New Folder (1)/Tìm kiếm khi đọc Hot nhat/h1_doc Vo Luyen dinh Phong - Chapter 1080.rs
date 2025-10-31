@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>h1_doc Vo Luyen dinh Phong - Chapter 1080</name>
+   <tag></tag>
+   <elementGuidId>3e5dc25a-abb7-4f20-be07-cf0d16fd530a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>h1.manga-name</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//header[@id='readingHeader']/div/h1</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>h1</value>
+      <webElementGuid>b009aec4-ca32-45e7-9748-5c6988610904</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>manga-name</value>
+      <webElementGuid>8a45a9ad-0c5a-465f-8670-f93d19509a42</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                Đọc Võ Luyện Đỉnh Phong - Chapter 1080
+            </value>
+      <webElementGuid>f78349b8-7830-4f2f-a619-917e117b4b44</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;readingHeader&quot;)/div[@class=&quot;r-left&quot;]/h1[@class=&quot;manga-name&quot;]</value>
+      <webElementGuid>3dc6f08a-ed99-4171-9419-57df2668d1e8</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//header[@id='readingHeader']/div/h1</value>
+      <webElementGuid>22c1c703-3d14-43d9-8974-77d5b4633c21</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Đăng nhập'])[1]/following::h1[1]</value>
+      <webElementGuid>6c41d1de-641e-485d-a118-fbd9589cb82f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Chapter 1080'])[1]/preceding::h1[1]</value>
+      <webElementGuid>58453f04-c6eb-4b8b-baa9-6e14729c1ef9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Đọc']/parent::*</value>
+      <webElementGuid>0bcbd6ba-24d8-465a-a9c1-965c1f3705db</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//h1</value>
+      <webElementGuid>7da81774-166c-4ebc-b06f-1571e1db42a3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//h1[(text() = '
+                Đọc Võ Luyện Đỉnh Phong - Chapter 1080
+            ' or . = '
+                Đọc Võ Luyện Đỉnh Phong - Chapter 1080
+            ')]</value>
+      <webElementGuid>16e4c16d-eca7-44e2-9ed3-bd62f5b12f4c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

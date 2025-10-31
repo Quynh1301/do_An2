@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Action (5471)</name>
+   <tag></tag>
+   <elementGuidId>68a74127-ab69-4323-93b0-442fcabd3261</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>li.has-sub.menu-tag > div.dropdown-menu > span:nth-of-type(2) > a.dropdown-item</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//header[@id='header']/div/div/ul/li[4]/div/span[2]/a</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>8ec89789-b280-4c60-8725-d2d2306d94a5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>dropdown-item</value>
+      <webElementGuid>9963aa67-e1bb-4619-9976-02aafb7e9249</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/genre/action</value>
+      <webElementGuid>b375c8da-85a3-4720-9328-052887b5e54a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Action (5471)</value>
+      <webElementGuid>592cff7e-e1a3-4595-aee6-813c080f8f76</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;header&quot;)/div[@class=&quot;container&quot;]/div[@class=&quot;main-header d-flex align-items-center&quot;]/ul[@class=&quot;nav navbar-nav flex-row flex-wrap main-menu d-none d-xl-flex&quot;]/li[@class=&quot;has-sub menu-tag&quot;]/div[@class=&quot;dropdown-menu&quot;]/span[2]/a[@class=&quot;dropdown-item&quot;]</value>
+      <webElementGuid>fa17a02a-7cfb-44e9-a1a3-cd923673ba74</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//header[@id='header']/div/div/ul/li[4]/div/span[2]/a</value>
+      <webElementGuid>7ab30129-763b-4274-a59d-2414ceff340a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:link</name>
+      <type>Main</type>
+      <value>//a[contains(text(),'Action (5471)')]</value>
+      <webElementGuid>2902313a-a763-48e7-8412-2aa473f510c7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='HangTruyen (217)'])[1]/following::a[1]</value>
+      <webElementGuid>4a5a5a89-fd31-4e5e-ab8f-1da67b6beb4c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tags'])[1]/following::a[2]</value>
+      <webElementGuid>371e35a2-660e-41fc-a528-7755be8e499a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Romance (5436)'])[1]/preceding::a[1]</value>
+      <webElementGuid>5c5a9b8b-ae99-47f4-8484-2e9655df008d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Comedy (5165)'])[1]/preceding::a[2]</value>
+      <webElementGuid>801d68de-f5dc-449c-a0db-35ba18f501ae</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Action (5471)']/parent::*</value>
+      <webElementGuid>2f425351-e549-4086-983c-32c7360b8c02</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>//a[contains(@href, '/genre/action')]</value>
+      <webElementGuid>1411e84e-e428-4972-abce-796bc0fd5957</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//li[4]/div/span[2]/a</value>
+      <webElementGuid>38ccc799-3f40-498d-a30c-3b136da03315</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/genre/action' and (text() = 'Action (5471)' or . = 'Action (5471)')]</value>
+      <webElementGuid>7e901de6-1bfb-4469-9b9d-864cdc85083e</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
